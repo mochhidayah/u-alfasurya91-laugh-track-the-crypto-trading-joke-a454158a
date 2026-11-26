@@ -1,0 +1,1 @@
+{"description":"Laugh Track entry: a joke workshop that picks the sharpest one-line crypto trading joke and writes it to /output/entry.txt","license":"MIT","main":"main.ts","name":"u-alfasurya91-laugh-track-the-crypto-trading-joke-a454158a","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}

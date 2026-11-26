@@ -1,0 +1,6 @@
+node_modules/
+.output/
+output/
+entry.txt
+.DS_Store
+# laugh-track local runs stay out of the repo
